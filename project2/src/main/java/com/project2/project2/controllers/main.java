@@ -2,18 +2,22 @@ package com.project2.project2.controllers;
 
 import com.project2.project2.Database.dbFunctions;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.*;
 import com.project2.project2.Database.usersDocModel;
 
 import java.util.List;
 
+//@Controller
+//@RestController;
 @RestController
 public class main {
 
-    @GetMapping("/hello")
+    @GetMapping("/home")
     public String helloworld(){
         return "hello world ";
     }
+
 
 /*
     @Autowired
@@ -32,6 +36,8 @@ public class main {
         return obj;
     }
 */
+
+
 @Autowired
 public dbFunctions dbFunctions;
 public usersDocModel userobj;
